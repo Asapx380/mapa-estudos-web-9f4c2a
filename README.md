@@ -1,39 +1,42 @@
 # Mapa de estudos — Desenvolvimento Web
 
-Guia visual para estudar HTML, CSS, Git, JavaScript, TypeScript, Node.js e React. Cada item abre um painel com o significado e um exemplo curto.
+Guia visual de HTML, CSS, Git, GitHub, JavaScript, TypeScript, Node.js e React. Cada item abre uma explicação e um exemplo curto.
 
-## Como usar
+[Abrir mapa](https://asapx380.github.io/mapa-estudos-web-9f4c2a/)
 
-Abra `index.html` no navegador.
+## Funcionalidades
 
-- Busque por nome, por exemplo `imagem`
-- Filtre pela tecnologia e, em seguida, pelo assunto
-- Use Ctrl/Cmd + P para salvar uma versão em PDF
+- Busca por conceito, tecnologia e descrição, com normalização de acentos.
+- Filtros por tecnologia e assunto.
+- Painel de detalhes com exemplos de código.
+- Impressão pelo navegador, incluindo exportação para PDF.
 
-## Arquivos
+## Executar localmente
 
-```text
-index.html    Página do mapa
-styles.css    Layout e filtros
-script.js     Itens, busca e o painel de detalhe
-```
-
-Site estático, sem build.
-
-## Desenvolvimento e validação
-
-Este projeto é estático. Para servir a pasta localmente, com Python instalado:
+Abra `index.html` no navegador ou, com Python instalado, execute:
 
 ```bash
 python -m http.server 8080
 ```
 
-Abra `http://localhost:8080/`. Para conferir a sintaxe, com Node.js instalado:
+Abra `http://localhost:8080/`. O projeto usa HTML, CSS e JavaScript e não precisa de instalação de dependências, backend ou build.
+
+## Validação
+
+Com Node.js 22 ou superior:
 
 ```bash
-node --check script.js
+node scripts/check-static.mjs index.html
 ```
 
-Teste a busca com e sem acentos, os filtros por tecnologia e assunto, a abertura e o fechamento do painel e a impressão. Confira também a navegação pelo teclado.
+O comando confere referências locais do HTML e a sintaxe do JavaScript. A mesma rotina roda no GitHub Actions. Para validar a interface, confira busca, filtros, estado sem resultados, abertura do painel, fechamento com Escape e impressão.
 
-A verificação de sintaxe não substitui os testes da interface e das integrações.
+## Estrutura
+
+```text
+index.html    Estrutura da página e painel de detalhes
+styles.css    Layout, filtros e impressão
+script.js     Conteúdo, busca e interações
+```
+
+O conteúdo é um material de consulta; os exemplos são curtos e devem ser adaptados ao contexto de cada aplicação.
